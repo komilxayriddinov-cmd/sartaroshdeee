@@ -1,0 +1,572 @@
+{
+  "shopSettings": {
+    "name": "Sartaroshdeee",
+    "tagline": {
+      "uz": "Zamonaviy erkaklar sartaroshxonasi",
+      "ru": "Современный мужской барбершоп",
+      "en": "Modern Gentlemen's Barbershop"
+    },
+    "address": {
+      "uz": "Toshkent sh., Amir Temur shoh ko'chasi, 45-uy",
+      "ru": "г. Ташкент, пр. Амира Темура, 45",
+      "en": "45 Amir Temur Avenue, Tashkent"
+    },
+    "phone": "+998 90 123 45 67",
+    "email": "info@sartaroshdeee.uz",
+    "instagram": "@sartaroshdeee.uz",
+    "telegram": "@sartaroshdeee_bot",
+    "workingHours": {
+      "open": "09:00",
+      "close": "21:00",
+      "slotDurationMinutes": 60,
+      "daysOpen": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ]
+    }
+  },
+  "services": [
+    {
+      "id": "srv-1",
+      "name": {
+        "uz": "Klassik soch olish",
+        "ru": "Классическая стрижка",
+        "en": "Classic Haircut"
+      },
+      "description": {
+        "uz": "Bosh yuvish, aniq kesish va soch turmaklash",
+        "ru": "Мытьё головы, точная стрижка и укладка",
+        "en": "Wash, precision scissor & clipper cut, and styling"
+      },
+      "price": 120000,
+      "duration": 45
+    },
+    {
+      "id": "srv-2",
+      "name": {
+        "uz": "Fade va zamonaviy turmak",
+        "ru": "Фейд и современная укладка",
+        "en": "Skin Fade & Styling"
+      },
+      "description": {
+        "uz": "Toza o'tish (skin/mid/low fade) va professional fiksatsiya",
+        "ru": "Чистый переход (skin/mid/low fade) и профессиональный стайлинг",
+        "en": "Seamless skin, mid, or low fade with premium matte finish"
+      },
+      "price": 140000,
+      "duration": 50
+    },
+    {
+      "id": "srv-3",
+      "name": {
+        "uz": "Soqol tekislash va issiq sochiq",
+        "ru": "Моделирование бороды и горячее полотенце",
+        "en": "Beard Sculpt & Hot Towel"
+      },
+      "description": {
+        "uz": "Soqol konturi, bug'li issiq sochiq va parvarish moyi",
+        "ru": "Чёткий контур бороды, распаривание и уходовое масло",
+        "en": "Razor-sharp beard line-up, hot towel ritual & nourishing oil"
+      },
+      "price": 80000,
+      "duration": 30
+    },
+    {
+      "id": "srv-4",
+      "name": {
+        "uz": "To'liq kompleks (Soch + Soqol)",
+        "ru": "Полный комплекс (Стрижка + Борода)",
+        "en": "Full Grooming Package"
+      },
+      "description": {
+        "uz": "Soch olish, soqol tekislash, issiq sochiq va bosh massaji",
+        "ru": "Стрижка, моделирование бороды, горячее полотенце и массаж",
+        "en": "Complete haircut, beard sculpt, hot towel & relaxing scalp massage"
+      },
+      "price": 180000,
+      "duration": 75
+    },
+    {
+      "id": "srv-5",
+      "name": {
+        "uz": "Qirollik qirg'ich (Royal Shave)",
+        "ru": "Королевское бритьё",
+        "en": "Royal Straight-Razor Shave"
+      },
+      "description": {
+        "uz": "An'anaviy xavfsiz ustara bilan silliq qirish va tinchlantiruvchi balzam",
+        "ru": "Гладкое бритьё опасной бритвой с успокаивающим бальзамом",
+        "en": "Traditional straight-razor shave with steam towels & soothing balm"
+      },
+      "price": 100000,
+      "duration": 40
+    },
+    {
+      "id": "srv-6",
+      "name": {
+        "uz": "Bolalar soch olishi",
+        "ru": "Детская стрижка",
+        "en": "Junior Haircut"
+      },
+      "description": {
+        "uz": "12 yoshgacha bolalar uchun qulay va chiroyli soch turmagi",
+        "ru": "Аккуратная и комфортная стрижка для детей до 12 лет",
+        "en": "Comfortable, stylish haircut for young gentlemen under 12"
+      },
+      "price": 90000,
+      "duration": 40
+    }
+  ],
+  "barbers": [
+    {
+      "id": "barber-1",
+      "name": "Azizbek Karimov",
+      "photo": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80",
+      "experience": 8,
+      "price": 140000,
+      "rating": 4.9,
+      "completedAppointments": 642,
+      "availability": "available",
+      "specialization": {
+        "uz": "Skin Fade & Zamonaviy Turmak",
+        "ru": "Скин-фейд и современные стрижки",
+        "en": "Skin Fade & Modern Styling"
+      },
+      "bio": {
+        "uz": "8 yillik tajribaga ega bosh sartarosh. Aniq fade o'tishlari va yuz tuzilishiga mos individual uslub yaratish bo'yicha mutaxassis.",
+        "ru": "Старший барбер с 8-летним опытом. Специализируется на безупречных фейдах и подборе индивидуального стиля под форму лица.",
+        "en": "Lead barber with 8 years of experience specializing in seamless skin fades and tailored silhouettes for every face shape."
+      },
+      "schedule": {
+        "days": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat"
+        ],
+        "start": "09:00",
+        "end": "20:00"
+      },
+      "services": [
+        "srv-1",
+        "srv-2",
+        "srv-3",
+        "srv-4"
+      ]
+    },
+    {
+      "id": "barber-2",
+      "name": "Rustam Alimov",
+      "photo": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80",
+      "experience": 10,
+      "price": 150000,
+      "rating": 5,
+      "completedAppointments": 815,
+      "availability": "available",
+      "specialization": {
+        "uz": "Klassik Qaychi & Soqol Arxitekturasi",
+        "ru": "Классика ножницами и архитектура бороды",
+        "en": "Scissor Craft & Beard Architecture"
+      },
+      "bio": {
+        "uz": "10 yillik xalqaro tajriba. Klassik erkaklar soch turmaklari va qirollik ustara parvarishi ustasi.",
+        "ru": "10 лет международного опыта. Мастер классических мужских стрижек ножницами и королевского бритья.",
+        "en": "Master barber with 10 years of international training in classic scissor work and straight-razor beard sculpting."
+      },
+      "schedule": {
+        "days": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat"
+        ],
+        "start": "10:00",
+        "end": "21:00"
+      },
+      "services": [
+        "srv-1",
+        "srv-3",
+        "srv-4",
+        "srv-5"
+      ]
+    },
+    {
+      "id": "barber-3",
+      "name": "Jasur Tursunov",
+      "photo": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=800&q=80",
+      "experience": 6,
+      "price": 120000,
+      "rating": 4.8,
+      "completedAppointments": 430,
+      "availability": "busy",
+      "specialization": {
+        "uz": "Teksturali Turmak & Crop",
+        "ru": "Текстурные стрижки и кроп",
+        "en": "Textured Crops & Taper Fades"
+      },
+      "bio": {
+        "uz": "Yengil teksturali turmaklar va tabiiy hajm berish bo'yicha mutaxassis. Har bir mijozga puxta e'tibor.",
+        "ru": "Эксперт по текстурным стрижкам, кропам и естественному объёму. Внимательный подход к деталям.",
+        "en": "Specialist in textured crops, taper fades, and effortless natural volume with sharp attention to detail."
+      },
+      "schedule": {
+        "days": [
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat",
+          "Sun"
+        ],
+        "start": "09:00",
+        "end": "19:00"
+      },
+      "services": [
+        "srv-1",
+        "srv-2",
+        "srv-4",
+        "srv-6"
+      ]
+    },
+    {
+      "id": "barber-4",
+      "name": "Sardorbek Nazarov",
+      "photo": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=800&q=80",
+      "experience": 7,
+      "price": 130000,
+      "rating": 4.9,
+      "completedAppointments": 518,
+      "availability": "available",
+      "specialization": {
+        "uz": "Soqol Parvarishi & Royal Shave",
+        "ru": "Уход за бородой и королевское бритьё",
+        "en": "Beard Grooming & Royal Shave"
+      },
+      "bio": {
+        "uz": "Soqol parvarishi va issiq sochiq marosimlari bo'yicha yetakchi usta. Terini tirnashxususisiz toza natija.",
+        "ru": "Ведущий мастер по уходу за бородой и ритуалам с горячим полотенцем. Идеальная чистота без раздражения.",
+        "en": "Dedicated beard specialist known for precision razor line-ups and relaxing hot-towel grooming rituals."
+      },
+      "schedule": {
+        "days": [
+          "Mon",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat",
+          "Sun"
+        ],
+        "start": "10:00",
+        "end": "20:00"
+      },
+      "services": [
+        "srv-1",
+        "srv-3",
+        "srv-4",
+        "srv-5"
+      ]
+    },
+    {
+      "id": "barber-5",
+      "name": "Bekzod Rahimov",
+      "photo": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=800&q=80",
+      "experience": 5,
+      "price": 115000,
+      "rating": 4.8,
+      "completedAppointments": 365,
+      "availability": "available",
+      "specialization": {
+        "uz": "Tezkor Biznes Turmaklar",
+        "ru": "Деловые и классические стрижки",
+        "en": "Executive & Business Cuts"
+      },
+      "bio": {
+        "uz": "Ishbilarmonlar uchun tartibli, toza va uzoq vaqt shaklini yo'qotmaydigan soch turmaklari ustasi.",
+        "ru": "Мастер аккуратных деловых стрижек, которые долго сохраняют форму и легко укладываются.",
+        "en": "Focused on crisp executive haircuts that grow out cleanly and stay effortless to style all week."
+      },
+      "schedule": {
+        "days": [
+          "Mon",
+          "Tue",
+          "Thu",
+          "Fri",
+          "Sat",
+          "Sun"
+        ],
+        "start": "09:00",
+        "end": "19:00"
+      },
+      "services": [
+        "srv-1",
+        "srv-2",
+        "srv-3",
+        "srv-6"
+      ]
+    },
+    {
+      "id": "barber-6",
+      "name": "Dilshod Xolmatov",
+      "photo": "https://images.unsplash.com/photo-1534030347209-467a5b0ad3e6?auto=format&fit=crop&w=800&q=80",
+      "experience": 4,
+      "price": 110000,
+      "rating": 4.7,
+      "completedAppointments": 289,
+      "availability": "available",
+      "specialization": {
+        "uz": "Yoshlar Uslubi & Taper Fade",
+        "ru": "Молодёжный стиль и тейпер-фейд",
+        "en": "Contemporary Taper & Line-Ups"
+      },
+      "bio": {
+        "uz": "Zamonaviy trendlar, toza chiziqlar va yoshlarbop kreativ turmaklar bo'yicha iqtidorli sartarosh.",
+        "ru": "Талантливый барбер, специализирующийся на современных трендах, чётких линиях и молодёжных стрижках.",
+        "en": "Creative stylist focused on contemporary taper fades, sharp line-ups, and modern street-luxury looks."
+      },
+      "schedule": {
+        "days": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Fri",
+          "Sat",
+          "Sun"
+        ],
+        "start": "11:00",
+        "end": "21:00"
+      },
+      "services": [
+        "srv-1",
+        "srv-2",
+        "srv-4",
+        "srv-6"
+      ]
+    },
+    {
+      "id": "barber-7",
+      "name": "Otabek Mirzayev",
+      "photo": "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=800&q=80",
+      "experience": 9,
+      "price": 145000,
+      "rating": 4.9,
+      "completedAppointments": 710,
+      "availability": "offline",
+      "specialization": {
+        "uz": "VIP Kompleks & Uzun Sochlar",
+        "ru": "VIP-комплекс и длинные стрижки",
+        "en": "VIP Grooming & Long Hair"
+      },
+      "bio": {
+        "uz": "Uzun va o'rta uzunlikdagi erkaklar sochlari bilan ishlash hamda VIP parvarish bo'yicha 9 yillik tajriba.",
+        "ru": "9 лет опыта работы с мужскими стрижками средней и большой длины, а также VIP-уходом.",
+        "en": "9 years of expertise in medium-to-long men's hair sculpting and full VIP grooming experiences."
+      },
+      "schedule": {
+        "days": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Sat"
+        ],
+        "start": "10:00",
+        "end": "20:00"
+      },
+      "services": [
+        "srv-1",
+        "srv-2",
+        "srv-4",
+        "srv-5"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-1",
+      "author": "Timur Rasulov",
+      "barberName": "Azizbek Karimov",
+      "rating": 5,
+      "text": {
+        "uz": "Toshkentdagi eng toza skin fade! Muhit juda shinam, vaqtida qabul qilishdi.",
+        "ru": "Лучший скин-фейд в Ташкенте! Очень стильная атмосфера, приняли ровно по записи.",
+        "en": "Cleanest skin fade in Tashkent. Refined atmosphere and zero waiting time."
+      }
+    },
+    {
+      "id": "rev-2",
+      "author": "Akmal Sultonov",
+      "barberName": "Rustam Alimov",
+      "rating": 5,
+      "text": {
+        "uz": "Rustam aka haqiqiy professional. Soqol va issiq sochiq xizmati a'lo darajada.",
+        "ru": "Рустам — настоящий профессионал. Моделирование бороды и горячее полотенце на высшем уровне.",
+        "en": "Rustam is a true craftsman. The beard sculpt and hot towel ritual are unmatched."
+      }
+    },
+    {
+      "id": "rev-3",
+      "author": "Farrux Abdullayev",
+      "barberName": "Sardorbek Nazarov",
+      "rating": 5,
+      "text": {
+        "uz": "Onlayn band qilish juda qulay ekan, 1 daqiqada joy band qildim.",
+        "ru": "Онлайн-запись очень удобная, забронировал время буквально за минуту.",
+        "en": "Online booking is effortless—reserved my exact slot in under a minute."
+      }
+    }
+  ],
+  "appointments": [
+    {
+      "id": "SRT-1008",
+      "barberId": "barber-5",
+      "barberName": "Bekzod Rahimov",
+      "serviceId": "srv-1",
+      "serviceName": "Classic Haircut",
+      "serviceNames": {
+        "uz": "Klassik soch olish",
+        "ru": "Классическая стрижка",
+        "en": "Classic Haircut"
+      },
+      "price": 120000,
+      "date": "2026-12-17",
+      "time": "18:00",
+      "customerName": "ddddsds",
+      "customerPhone": "77667767333",
+      "comment": "",
+      "status": "pending",
+      "isDemo": false,
+      "createdAt": "2026-12-17T12:50:04.496Z"
+    },
+    {
+      "id": "SRT-1007",
+      "barberId": "barber-1",
+      "barberName": "Azizbek Karimov",
+      "serviceId": "srv-1",
+      "serviceName": "Classic Haircut",
+      "serviceNames": {
+        "uz": "Klassik soch olish",
+        "ru": "Классическая стрижка",
+        "en": "Classic Haircut"
+      },
+      "price": 120000,
+      "date": "2026-12-17",
+      "time": "19:00",
+      "customerName": "wwqqw",
+      "customerPhone": "879895800",
+      "comment": "",
+      "status": "pending",
+      "isDemo": false,
+      "createdAt": "2026-12-17T12:48:28.603Z"
+    },
+    {
+      "id": "SRT-1006",
+      "barberId": "barber-1",
+      "barberName": "Azizbek Karimov",
+      "serviceId": "srv-1",
+      "serviceName": "Classic Haircut",
+      "serviceNames": {
+        "uz": "Klassik soch olish",
+        "ru": "Классическая стрижка",
+        "en": "Classic Haircut"
+      },
+      "price": 120000,
+      "date": "2026-12-17",
+      "time": "18:00",
+      "customerName": "wwqqw",
+      "customerPhone": "879895800",
+      "comment": "ghhghhg",
+      "status": "pending",
+      "isDemo": false,
+      "createdAt": "2026-12-17T12:47:01.484Z"
+    },
+    {
+      "id": "SRT-1001",
+      "barberId": "barber-1",
+      "barberName": "Azizbek Karimov",
+      "serviceId": "srv-2",
+      "serviceName": "Skin Fade & Styling",
+      "price": 140000,
+      "date": "2026-12-17",
+      "time": "11:00",
+      "customerName": "Kamoliddin Yusupov",
+      "customerPhone": "+998 90 555 12 34",
+      "comment": "Mid skin fade please",
+      "status": "completed",
+      "isDemo": true,
+      "createdAt": "2026-12-17T08:30:00.000Z"
+    },
+    {
+      "id": "SRT-1002",
+      "barberId": "barber-2",
+      "barberName": "Rustam Alimov",
+      "serviceId": "srv-4",
+      "serviceName": "Full Grooming Package",
+      "price": 180000,
+      "date": "2026-12-17",
+      "time": "14:00",
+      "customerName": "Bobur Toshmatov",
+      "customerPhone": "+998 93 777 88 99",
+      "comment": "",
+      "status": "confirmed",
+      "isDemo": true,
+      "createdAt": "2026-12-17T09:15:00.000Z"
+    },
+    {
+      "id": "SRT-1003",
+      "barberId": "barber-4",
+      "barberName": "Sardorbek Nazarov",
+      "serviceId": "srv-3",
+      "serviceName": "Beard Sculpt & Hot Towel",
+      "price": 80000,
+      "date": "2026-12-18",
+      "time": "12:00",
+      "customerName": "Islomjon Qodirov",
+      "customerPhone": "+998 97 321 45 67",
+      "comment": "Sensitive skin",
+      "status": "pending",
+      "isDemo": true,
+      "createdAt": "2026-12-17T10:00:00.000Z"
+    },
+    {
+      "id": "SRT-1004",
+      "barberId": "barber-3",
+      "barberName": "Jasur Tursunov",
+      "serviceId": "srv-1",
+      "serviceName": "Classic Haircut",
+      "price": 120000,
+      "date": "2026-12-16",
+      "time": "16:00",
+      "customerName": "Sanjar Muminov",
+      "customerPhone": "+998 91 234 56 78",
+      "comment": "",
+      "status": "completed",
+      "isDemo": true,
+      "createdAt": "2026-12-15T14:20:00.000Z"
+    },
+    {
+      "id": "SRT-1005",
+      "barberId": "barber-5",
+      "barberName": "Bekzod Rahimov",
+      "serviceId": "srv-1",
+      "serviceName": "Classic Haircut",
+      "price": 120000,
+      "date": "2026-12-15",
+      "time": "15:00",
+      "customerName": "Umidjon Ergashov",
+      "customerPhone": "+998 99 888 11 22",
+      "comment": "",
+      "status": "cancelled",
+      "isDemo": true,
+      "createdAt": "2026-12-14T11:00:00.000Z"
+    }
+  ]
+}
