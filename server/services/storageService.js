@@ -4,7 +4,9 @@ import { fileURLToPath } from 'url';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
-const SEED_DB_PATH = path.join(__dirname, '..', 'data', 'db.json');
+const RELATIVE_SEED = path.join(__dirname, '..', 'data', 'db.json');
+const CWD_SEED = path.resolve(process.cwd(), 'server', 'data', 'db.json');
+const SEED_DB_PATH = fs.existsSync(RELATIVE_SEED) ? RELATIVE_SEED : CWD_SEED;
 const DB_PATH = process.env.VERCEL ? path.join('/tmp', 'sartaroshdeee-db.json') : SEED_DB_PATH;
 
 function ensureDBFile() {
