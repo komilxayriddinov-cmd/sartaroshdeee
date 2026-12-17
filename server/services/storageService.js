@@ -4,14 +4,23 @@ import { fileURLToPath } from 'url';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
-const DB_PATH = path.join(__dirname, '..', 'data', 'db.json');
+const SEED_DB_PATH = path.join(__dirname, '..', 'data', 'db.json');
+const DB_PATH = process.env.VERCEL ? path.join('/tmp', 'sartaroshdeee-db.json') : SEED_DB_PATH;
+
+function ensureDBFile() {
+  if (process.env.VERCEL && !fs.existsSync(DB_PATH)) {
+    fs.copyFileSync(SEED_DB_PATH, DB_PATH);
+  }
+}
 
 export function readDB() {
+  ensureDBFile();
   const raw = fs.readFileSync(DB_PATH, 'utf-8');
   return JSON.parse(raw);
 }
 
 export function writeDB(data) {
+  ensureDBFile();
   const tmpPath = `${DB_PATH}.tmp`;
   fs.writeFileSync(tmpPath, JSON.stringify(data, null, 2), 'utf-8');
   fs.renameSync(tmpPath, DB_PATH);
